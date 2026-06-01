@@ -1,0 +1,14 @@
+[package]
+name = "rust-dio-santander"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[workspace]
+members = [
+    "_1_variaveis_multabilidade",
+    "_2_constantes_estaticas",
+    "_3_shadowing",
+    "_4_tipos_de_dados"
+]
